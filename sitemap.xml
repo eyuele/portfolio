@@ -1,19 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://eyuelesubalew.vercel.app/index.html</loc>
+        <loc>https://eyuelesubalew.vercel.app/</loc>
+        <lastmod>2026-12-18</lastmod>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://eyuelesubalew.vercel.app/portfolio/index.html</loc>
+        <loc>https://eyuelesubalew.vercel.app/portfolio/</loc>
+        <lastmod>2026-12-18</lastmod>
         <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://eyuelesubalew.vercel.app/order/index.html</loc>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://eyuelesubalew.vercel.app/aboutme/index.html</loc>
-        <priority>0.6</priority>
     </url>
 </urlset>
